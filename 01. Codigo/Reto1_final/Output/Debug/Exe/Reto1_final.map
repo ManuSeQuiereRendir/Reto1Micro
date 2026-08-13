@@ -1,0 +1,505 @@
+***********************************************************************************************
+***                                                                                         ***
+***                                    LINK INFORMATION                                     ***
+***                                                                                         ***
+***********************************************************************************************
+
+Linker version:
+
+  SEGGER ARM Linker 4.44.5 compiled Jul 24 2026 18:49:38
+  Copyright (c) 2017-2026 SEGGER Microcontroller GmbH    www.segger.com
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                     MODULE SUMMARY                                      ***
+***                                                                                         ***
+***********************************************************************************************
+
+Memory use by input file:
+
+  Object File                                       RX Code     RO Data     RW Data     ZI Data
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  start.o                                               488                                    
+  stm32f401xc_Vectors.o                                 532                                    
+  STM32F4xx_Startup.o                                    60                                    
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (3 objects)                                1 080                                    
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Linker created (shared data, fills, blocks):                                            2 048
+  =============================================  ==========  ==========  ==========  ==========
+  Total:                                              1 080                               2 048
+  =============================================  ==========  ==========  ==========  ==========
+
+Memory use by archive member:
+
+Memory use by linker:
+
+  Description                                       RX Code     RO Data     RW Data     ZI Data
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Memory for block 'stack'                                                                2 048
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (linker created):                                                              2 048
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Objects (3 files)                                   1 080                                    
+  =============================================  ==========  ==========  ==========  ==========
+  Total:                                              1 080                               2 048
+  =============================================  ==========  ==========  ==========  ==========
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                     SECTION DETAIL                                      ***
+***                                                                                         ***
+***********************************************************************************************
+
+Sections by address:
+
+  Range              Symbol or [section] Name         Size  Al  Init  Ac  Object File
+  -----------------  -------------------------  ----------  --  ----  --  -----------
+  08000000-08000193  _vectors                          404  512  
+                                                                Code  RX  stm32f401xc_Vectors.o
+  08000194-0800037B  COL_MAP                           488   4  Code  RX  start.o
+  0800037C-080003A3  HardFault_Handler                  40   4  Code  RX  STM32F4xx_Startup.o
+  080003A4-080003A5  NMI_Handler                         2   2  Code  RX  stm32f401xc_Vectors.o
+  080003A6-080003A7  MemManage_Handler                   2   2  Code  RX  stm32f401xc_Vectors.o
+  080003A8-080003A9  BusFault_Handler                    2   2  Code  RX  stm32f401xc_Vectors.o
+  080003AA-080003AB  UsageFault_Handler                  2   2  Code  RX  stm32f401xc_Vectors.o
+  080003AC-080003AD  SVC_Handler                         2   2  Code  RX  stm32f401xc_Vectors.o
+  080003AE-080003AF  DebugMon_Handler                    2   2  Code  RX  stm32f401xc_Vectors.o
+  080003B0-080003B1  PendSV_Handler                      2   2  Code  RX  stm32f401xc_Vectors.o
+  080003B2-080003B3  SysTick_Handler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  080003B4-080003B5  WWDG_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  080003B6-080003B7  PVD_IRQHandler                      2   2  Code  RX  stm32f401xc_Vectors.o
+  080003B8-080003B9  TAMP_STAMP_IRQHandler               2   2  Code  RX  stm32f401xc_Vectors.o
+  080003BA-080003BB  RTC_WKUP_IRQHandler                 2   2  Code  RX  stm32f401xc_Vectors.o
+  080003BC-080003BD  FLASH_IRQHandler                    2   2  Code  RX  stm32f401xc_Vectors.o
+  080003BE-080003BF  RCC_IRQHandler                      2   2  Code  RX  stm32f401xc_Vectors.o
+  080003C0-080003C1  EXTI0_IRQHandler                    2   2  Code  RX  stm32f401xc_Vectors.o
+  080003C2-080003C3  EXTI1_IRQHandler                    2   2  Code  RX  stm32f401xc_Vectors.o
+  080003C4-080003C5  EXTI2_IRQHandler                    2   2  Code  RX  stm32f401xc_Vectors.o
+  080003C6-080003C7  EXTI3_IRQHandler                    2   2  Code  RX  stm32f401xc_Vectors.o
+  080003C8-080003C9  EXTI4_IRQHandler                    2   2  Code  RX  stm32f401xc_Vectors.o
+  080003CA-080003CB  DMA1_Stream0_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  080003CC-080003CD  DMA1_Stream1_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  080003CE-080003CF  DMA1_Stream2_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  080003D0-080003D1  DMA1_Stream3_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  080003D2-080003D3  DMA1_Stream4_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  080003D4-080003D5  DMA1_Stream5_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  080003D6-080003D7  DMA1_Stream6_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  080003D8-080003D9  ADC_IRQHandler                      2   2  Code  RX  stm32f401xc_Vectors.o
+  080003DA-080003DB  EXTI9_5_IRQHandler                  2   2  Code  RX  stm32f401xc_Vectors.o
+  080003DC-080003DD  TIM1_BRK_TIM9_IRQHandler            2   2  Code  RX  stm32f401xc_Vectors.o
+  080003DE-080003DF  TIM1_UP_TIM10_IRQHandler            2   2  Code  RX  stm32f401xc_Vectors.o
+  080003E0-080003E1  TIM1_TRG_COM_TIM11_IRQHandler  
+                                                         2   2  Code  RX  stm32f401xc_Vectors.o
+  080003E2-080003E3  TIM1_CC_IRQHandler                  2   2  Code  RX  stm32f401xc_Vectors.o
+  080003E4-080003E5  TIM2_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  080003E6-080003E7  TIM3_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  080003E8-080003E9  TIM4_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  080003EA-080003EB  I2C1_EV_IRQHandler                  2   2  Code  RX  stm32f401xc_Vectors.o
+  080003EC-080003ED  I2C1_ER_IRQHandler                  2   2  Code  RX  stm32f401xc_Vectors.o
+  080003EE-080003EF  I2C2_EV_IRQHandler                  2   2  Code  RX  stm32f401xc_Vectors.o
+  080003F0-080003F1  I2C2_ER_IRQHandler                  2   2  Code  RX  stm32f401xc_Vectors.o
+  080003F2-080003F3  SPI1_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  080003F4-080003F5  SPI2_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  080003F6-080003F7  USART1_IRQHandler                   2   2  Code  RX  stm32f401xc_Vectors.o
+  080003F8-080003F9  USART2_IRQHandler                   2   2  Code  RX  stm32f401xc_Vectors.o
+  080003FA-080003FB  EXTI15_10_IRQHandler                2   2  Code  RX  stm32f401xc_Vectors.o
+  080003FC-080003FD  RTC_Alarm_IRQHandler                2   2  Code  RX  stm32f401xc_Vectors.o
+  080003FE-080003FF  OTG_FS_WKUP_IRQHandler              2   2  Code  RX  stm32f401xc_Vectors.o
+  08000400-08000401  DMA1_Stream7_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  08000402-08000403  SDIO_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  08000404-08000405  TIM5_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  08000406-08000407  SPI3_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  08000408-08000409  DMA2_Stream0_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  0800040A-0800040B  DMA2_Stream1_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  0800040C-0800040D  DMA2_Stream2_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  0800040E-0800040F  DMA2_Stream3_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  08000410-08000411  DMA2_Stream4_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  08000412-08000413  OTG_FS_IRQHandler                   2   2  Code  RX  stm32f401xc_Vectors.o
+  08000414-08000415  DMA2_Stream5_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  08000416-08000417  DMA2_Stream6_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  08000418-08000419  DMA2_Stream7_IRQHandler             2   2  Code  RX  stm32f401xc_Vectors.o
+  0800041A-0800041B  USART6_IRQHandler                   2   2  Code  RX  stm32f401xc_Vectors.o
+  0800041C-0800041D  I2C3_EV_IRQHandler                  2   2  Code  RX  stm32f401xc_Vectors.o
+  0800041E-0800041F  I2C3_ER_IRQHandler                  2   2  Code  RX  stm32f401xc_Vectors.o
+  08000420-08000421  FPU_IRQHandler                      2   2  Code  RX  stm32f401xc_Vectors.o
+  08000422-08000423  SPI4_IRQHandler                     2   2  Code  RX  stm32f401xc_Vectors.o
+  08000424-08000437  reset_handler                      20   2  Code  RX  STM32F4xx_Startup.o
+  08000438-2000F7FF  ( UNUSED .=.+402715592 )   402 715 592  
+                                                             -  ----  -   -
+  2000F800-2000FFFF  [.bss.block.stack]              2 048   8  None  ZI  [ Linker created ]
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                       SYMBOL LIST                                       ***
+***                                                                                         ***
+***********************************************************************************************
+
+Function symbols by name:
+
+  Symbol name                   Address        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ----------  -----  ----  --  -----------
+  ADC_IRQHandler             0x080003D9                  2  Code  Wk  stm32f401xc_Vectors.o
+  BusFault_Handler           0x080003A9                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream0_IRQHandler    0x080003CB                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream1_IRQHandler    0x080003CD                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream2_IRQHandler    0x080003CF                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream3_IRQHandler    0x080003D1                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream4_IRQHandler    0x080003D3                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream5_IRQHandler    0x080003D5                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream6_IRQHandler    0x080003D7                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream7_IRQHandler    0x08000401                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream0_IRQHandler    0x08000409                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream1_IRQHandler    0x0800040B                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream2_IRQHandler    0x0800040D                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream3_IRQHandler    0x0800040F                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream4_IRQHandler    0x08000411                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream5_IRQHandler    0x08000415                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream6_IRQHandler    0x08000417                  2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream7_IRQHandler    0x08000419                  2  Code  Wk  stm32f401xc_Vectors.o
+  DebugMon_Handler           0x080003AF                  2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI0_IRQHandler           0x080003C1                  2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI15_10_IRQHandler       0x080003FB                  2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI1_IRQHandler           0x080003C3                  2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI2_IRQHandler           0x080003C5                  2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI3_IRQHandler           0x080003C7                  2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI4_IRQHandler           0x080003C9                  2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI9_5_IRQHandler         0x080003DB                  2  Code  Wk  stm32f401xc_Vectors.o
+  FLASH_IRQHandler           0x080003BD                  2  Code  Wk  stm32f401xc_Vectors.o
+  FPU_IRQHandler             0x08000421                  2  Code  Wk  stm32f401xc_Vectors.o
+  HardFault_Handler          0x0800037D                  4  Code  Wk  STM32F4xx_Startup.o
+  I2C1_ER_IRQHandler         0x080003ED                  2  Code  Wk  stm32f401xc_Vectors.o
+  I2C1_EV_IRQHandler         0x080003EB                  2  Code  Wk  stm32f401xc_Vectors.o
+  I2C2_ER_IRQHandler         0x080003F1                  2  Code  Wk  stm32f401xc_Vectors.o
+  I2C2_EV_IRQHandler         0x080003EF                  2  Code  Wk  stm32f401xc_Vectors.o
+  I2C3_ER_IRQHandler         0x0800041F                  2  Code  Wk  stm32f401xc_Vectors.o
+  I2C3_EV_IRQHandler         0x0800041D                  2  Code  Wk  stm32f401xc_Vectors.o
+  MemManage_Handler          0x080003A7                  2  Code  Wk  stm32f401xc_Vectors.o
+  NMI_Handler                0x080003A5                  2  Code  Wk  stm32f401xc_Vectors.o
+  OTG_FS_IRQHandler          0x08000413                  2  Code  Wk  stm32f401xc_Vectors.o
+  OTG_FS_WKUP_IRQHandler     0x080003FF                  2  Code  Wk  stm32f401xc_Vectors.o
+  PVD_IRQHandler             0x080003B7                  2  Code  Wk  stm32f401xc_Vectors.o
+  PendSV_Handler             0x080003B1                  2  Code  Wk  stm32f401xc_Vectors.o
+  RCC_IRQHandler             0x080003BF                  2  Code  Wk  stm32f401xc_Vectors.o
+  RTC_Alarm_IRQHandler       0x080003FD                  2  Code  Wk  stm32f401xc_Vectors.o
+  RTC_WKUP_IRQHandler        0x080003BB                  2  Code  Wk  stm32f401xc_Vectors.o
+  Reset_Handler              0x08000425                  2  Code  Gb  STM32F4xx_Startup.o
+  SDIO_IRQHandler            0x08000403                  2  Code  Wk  stm32f401xc_Vectors.o
+  SPI1_IRQHandler            0x080003F3                  2  Code  Wk  stm32f401xc_Vectors.o
+  SPI2_IRQHandler            0x080003F5                  2  Code  Wk  stm32f401xc_Vectors.o
+  SPI3_IRQHandler            0x08000407                  2  Code  Wk  stm32f401xc_Vectors.o
+  SPI4_IRQHandler            0x08000423                  2  Code  Wk  stm32f401xc_Vectors.o
+  SVC_Handler                0x080003AD                  2  Code  Wk  stm32f401xc_Vectors.o
+  SysTick_Handler            0x080003B3                  2  Code  Wk  stm32f401xc_Vectors.o
+  TAMP_STAMP_IRQHandler      0x080003B9                  2  Code  Wk  stm32f401xc_Vectors.o
+  TIM1_BRK_TIM9_IRQHandler   0x080003DD                  2  Code  Wk  stm32f401xc_Vectors.o
+  TIM1_CC_IRQHandler         0x080003E3                  2  Code  Wk  stm32f401xc_Vectors.o
+  TIM1_TRG_COM_TIM11_IRQHandler  
+                             0x080003E1                  2  Code  Wk  stm32f401xc_Vectors.o
+  TIM1_UP_TIM10_IRQHandler   0x080003DF                  2  Code  Wk  stm32f401xc_Vectors.o
+  TIM2_IRQHandler            0x080003E5                  2  Code  Wk  stm32f401xc_Vectors.o
+  TIM3_IRQHandler            0x080003E7                  2  Code  Wk  stm32f401xc_Vectors.o
+  TIM4_IRQHandler            0x080003E9                  2  Code  Wk  stm32f401xc_Vectors.o
+  TIM5_IRQHandler            0x08000405                  2  Code  Wk  stm32f401xc_Vectors.o
+  USART1_IRQHandler          0x080003F7                  2  Code  Wk  stm32f401xc_Vectors.o
+  USART2_IRQHandler          0x080003F9                  2  Code  Wk  stm32f401xc_Vectors.o
+  USART6_IRQHandler          0x0800041B                  2  Code  Wk  stm32f401xc_Vectors.o
+  UsageFault_Handler         0x080003AB                  2  Code  Wk  stm32f401xc_Vectors.o
+  WWDG_IRQHandler            0x080003B5                  2  Code  Wk  stm32f401xc_Vectors.o
+  _start                     0x0800019D                  4  Code  Gb  start.o
+  leds_off                   0x08000321                  4  Code  Lc  start.o
+  leds_on                    0x08000331                  4  Code  Lc  start.o
+  reset_handler              0x08000425                  2  Code  Gb  STM32F4xx_Startup.o
+  show_led                   0x080002FD                  4  Code  Lc  start.o
+  wait_ms                    0x08000341                  4  Code  Lc  start.o
+
+Function symbols by address:
+
+     Address  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  -------------------------  ----------  -----  ----  --  -----------
+  0x0800019D  _start                                     4  Code  Gb  start.o
+  0x080002FD  show_led                                   4  Code  Lc  start.o
+  0x08000321  leds_off                                   4  Code  Lc  start.o
+  0x08000331  leds_on                                    4  Code  Lc  start.o
+  0x08000341  wait_ms                                    4  Code  Lc  start.o
+  0x0800037D  HardFault_Handler                          4  Code  Wk  STM32F4xx_Startup.o
+  0x080003A5  NMI_Handler                                2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003A7  MemManage_Handler                          2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003A9  BusFault_Handler                           2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003AB  UsageFault_Handler                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003AD  SVC_Handler                                2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003AF  DebugMon_Handler                           2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003B1  PendSV_Handler                             2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003B3  SysTick_Handler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003B5  WWDG_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003B7  PVD_IRQHandler                             2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003B9  TAMP_STAMP_IRQHandler                      2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003BB  RTC_WKUP_IRQHandler                        2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003BD  FLASH_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003BF  RCC_IRQHandler                             2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003C1  EXTI0_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003C3  EXTI1_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003C5  EXTI2_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003C7  EXTI3_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003C9  EXTI4_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003CB  DMA1_Stream0_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003CD  DMA1_Stream1_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003CF  DMA1_Stream2_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003D1  DMA1_Stream3_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003D3  DMA1_Stream4_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003D5  DMA1_Stream5_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003D7  DMA1_Stream6_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003D9  ADC_IRQHandler                             2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003DB  EXTI9_5_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003DD  TIM1_BRK_TIM9_IRQHandler                   2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003DF  TIM1_UP_TIM10_IRQHandler                   2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003E1  TIM1_TRG_COM_TIM11_IRQHandler  
+                                                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003E3  TIM1_CC_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003E5  TIM2_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003E7  TIM3_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003E9  TIM4_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003EB  I2C1_EV_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003ED  I2C1_ER_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003EF  I2C2_EV_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003F1  I2C2_ER_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003F3  SPI1_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003F5  SPI2_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003F7  USART1_IRQHandler                          2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003F9  USART2_IRQHandler                          2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003FB  EXTI15_10_IRQHandler                       2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003FD  RTC_Alarm_IRQHandler                       2  Code  Wk  stm32f401xc_Vectors.o
+  0x080003FF  OTG_FS_WKUP_IRQHandler                     2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000401  DMA1_Stream7_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000403  SDIO_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000405  TIM5_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000407  SPI3_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000409  DMA2_Stream0_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x0800040B  DMA2_Stream1_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x0800040D  DMA2_Stream2_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x0800040F  DMA2_Stream3_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000411  DMA2_Stream4_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000413  OTG_FS_IRQHandler                          2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000415  DMA2_Stream5_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000417  DMA2_Stream6_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000419  DMA2_Stream7_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  0x0800041B  USART6_IRQHandler                          2  Code  Wk  stm32f401xc_Vectors.o
+  0x0800041D  I2C3_EV_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x0800041F  I2C3_ER_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000421  FPU_IRQHandler                             2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000423  SPI4_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  0x08000425  reset_handler                              2  Code  Gb  STM32F4xx_Startup.o
+  0x08000425  Reset_Handler                              2  Code  Gb  STM32F4xx_Startup.o
+
+Function symbols by descending size:
+
+  Symbol name                      Size  Align  Type  Bd  Object File
+  -------------------------  ----------  -----  ----  --  -----------
+  ADC_IRQHandler                             2  Code  Wk  stm32f401xc_Vectors.o
+  BusFault_Handler                           2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream0_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream1_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream2_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream3_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream4_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream5_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream6_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA1_Stream7_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream0_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream1_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream2_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream3_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream4_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream5_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream6_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DMA2_Stream7_IRQHandler                    2  Code  Wk  stm32f401xc_Vectors.o
+  DebugMon_Handler                           2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI0_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI15_10_IRQHandler                       2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI1_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI2_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI3_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI4_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  EXTI9_5_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  FLASH_IRQHandler                           2  Code  Wk  stm32f401xc_Vectors.o
+  FPU_IRQHandler                             2  Code  Wk  stm32f401xc_Vectors.o
+  HardFault_Handler                          4  Code  Wk  STM32F4xx_Startup.o
+  I2C1_ER_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  I2C1_EV_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  I2C2_ER_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  I2C2_EV_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  I2C3_ER_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  I2C3_EV_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  MemManage_Handler                          2  Code  Wk  stm32f401xc_Vectors.o
+  NMI_Handler                                2  Code  Wk  stm32f401xc_Vectors.o
+  OTG_FS_IRQHandler                          2  Code  Wk  stm32f401xc_Vectors.o
+  OTG_FS_WKUP_IRQHandler                     2  Code  Wk  stm32f401xc_Vectors.o
+  PVD_IRQHandler                             2  Code  Wk  stm32f401xc_Vectors.o
+  PendSV_Handler                             2  Code  Wk  stm32f401xc_Vectors.o
+  RCC_IRQHandler                             2  Code  Wk  stm32f401xc_Vectors.o
+  RTC_Alarm_IRQHandler                       2  Code  Wk  stm32f401xc_Vectors.o
+  RTC_WKUP_IRQHandler                        2  Code  Wk  stm32f401xc_Vectors.o
+  Reset_Handler                              2  Code  Gb  STM32F4xx_Startup.o
+  SDIO_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  SPI1_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  SPI2_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  SPI3_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  SPI4_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  SVC_Handler                                2  Code  Wk  stm32f401xc_Vectors.o
+  SysTick_Handler                            2  Code  Wk  stm32f401xc_Vectors.o
+  TAMP_STAMP_IRQHandler                      2  Code  Wk  stm32f401xc_Vectors.o
+  TIM1_BRK_TIM9_IRQHandler                   2  Code  Wk  stm32f401xc_Vectors.o
+  TIM1_CC_IRQHandler                         2  Code  Wk  stm32f401xc_Vectors.o
+  TIM1_TRG_COM_TIM11_IRQHandler  
+                                             2  Code  Wk  stm32f401xc_Vectors.o
+  TIM1_UP_TIM10_IRQHandler                   2  Code  Wk  stm32f401xc_Vectors.o
+  TIM2_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  TIM3_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  TIM4_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  TIM5_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  USART1_IRQHandler                          2  Code  Wk  stm32f401xc_Vectors.o
+  USART2_IRQHandler                          2  Code  Wk  stm32f401xc_Vectors.o
+  USART6_IRQHandler                          2  Code  Wk  stm32f401xc_Vectors.o
+  UsageFault_Handler                         2  Code  Wk  stm32f401xc_Vectors.o
+  WWDG_IRQHandler                            2  Code  Wk  stm32f401xc_Vectors.o
+  _start                                     4  Code  Gb  start.o
+  leds_off                                   4  Code  Lc  start.o
+  leds_on                                    4  Code  Lc  start.o
+  reset_handler                              2  Code  Gb  STM32F4xx_Startup.o
+  show_led                                   4  Code  Lc  start.o
+  wait_ms                                    4  Code  Lc  start.o
+
+Untyped symbols by name:
+
+  Symbol name                     Value        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ----------  -----  ----  --  -----------
+  COL_MAP                    0x08000194       [488]      4  Code  Lc  start.o
+  __FLASH1_segment_end__     0x08020000                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_size__    0x00020000                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_start__   0x08000000                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_used_end__  
+                             0x08000438                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_used_size__  
+                             0x00000438                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_used_start__  
+                             0x08000000                     ----  Gb  [ Linker created ]
+  __FLASH_segment_end__      0x08020000                     ----  Gb  [ Linker created ]
+  __FLASH_segment_size__     0x00020000                     ----  Gb  [ Linker created ]
+  __FLASH_segment_start__    0x08000000                     ----  Gb  [ Linker created ]
+  __FLASH_segment_used_end__  
+                             0x08000438                     ----  Gb  [ Linker created ]
+  __FLASH_segment_used_size__  
+                             0x00000438                     ----  Gb  [ Linker created ]
+  __FLASH_segment_used_start__  
+                             0x08000000                     ----  Gb  [ Linker created ]
+  __HEAPSIZE__               0x00000000                     ----  Gb  [ Linker created ]
+  __RAM1_segment_end__       0x20010000                     ----  Gb  [ Linker created ]
+  __RAM1_segment_size__      0x00010000                     ----  Gb  [ Linker created ]
+  __RAM1_segment_start__     0x20000000                     ----  Gb  [ Linker created ]
+  __RAM1_segment_used_end__  0x20010000                     ----  Gb  [ Linker created ]
+  __RAM1_segment_used_size__  
+                             0x00000800                     ----  Gb  [ Linker created ]
+  __RAM1_segment_used_start__  
+                             0x2000F800                     ----  Gb  [ Linker created ]
+  __RAM_segment_end__        0x20010000                     ----  Gb  [ Linker created ]
+  __RAM_segment_size__       0x00010000                     ----  Gb  [ Linker created ]
+  __RAM_segment_start__      0x20000000                     ----  Gb  [ Linker created ]
+  __RAM_segment_used_end__   0x20010000                     ----  Gb  [ Linker created ]
+  __RAM_segment_used_size__  0x00000800                     ----  Gb  [ Linker created ]
+  __RAM_segment_used_start__  
+                             0x2000F800                     ----  Gb  [ Linker created ]
+  __STACKSIZE_PROCESS__      0x00000000                     ----  Gb  [ Linker created ]
+  __STACKSIZE__              0x00000800                     ----  Gb  [ Linker created ]
+  __stack_end__              0x20010000                     ----  Gb  [ Linker created ]
+  __thread_pointer$          0x00000000                     ----  Gb  [ Linker created ]
+  _vectors                   0x08000000       [404]    512  Code  Gb  stm32f401xc_Vectors.o
+  _vectors_end               0x08000194                512  Code  Lc  stm32f401xc_Vectors.o
+  chk_low                    0x0800024C                  4  Code  Lc  start.o
+  do_win                     0x08000294                  4  Code  Lc  start.o
+  loop                       0x0800021E                  4  Code  Lc  start.o
+  read_btn                   0x08000258                  4  Code  Lc  start.o
+  release                    0x080002EA                  4  Code  Lc  start.o
+  restart                    0x080002DC                  4  Code  Lc  start.o
+  wm_end                     0x0800035E                  4  Code  Lc  start.o
+  wm_loop                    0x08000344                  4  Code  Lc  start.o
+  wm_poll                    0x08000348                  4  Code  Lc  start.o
+
+Untyped symbols by address:
+
+       Value  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  -------------------------  ----------  -----  ----  --  -----------
+  0x00000000  __thread_pointer$                             ----  Gb  [ Linker created ]
+  0x00000000  __STACKSIZE_PROCESS__                         ----  Gb  [ Linker created ]
+  0x00000000  __HEAPSIZE__                                  ----  Gb  [ Linker created ]
+  0x00000438  __FLASH_segment_used_size__  
+                                                            ----  Gb  [ Linker created ]
+  0x00000438  __FLASH1_segment_used_size__  
+                                                            ----  Gb  [ Linker created ]
+  0x00000800  __STACKSIZE__                                 ----  Gb  [ Linker created ]
+  0x00000800  __RAM_segment_used_size__                     ----  Gb  [ Linker created ]
+  0x00000800  __RAM1_segment_used_size__  
+                                                            ----  Gb  [ Linker created ]
+  0x00010000  __RAM_segment_size__                          ----  Gb  [ Linker created ]
+  0x00010000  __RAM1_segment_size__                         ----  Gb  [ Linker created ]
+  0x00020000  __FLASH_segment_size__                        ----  Gb  [ Linker created ]
+  0x00020000  __FLASH1_segment_size__                       ----  Gb  [ Linker created ]
+  0x08000000  _vectors                        [404]    512  Code  Gb  stm32f401xc_Vectors.o
+  0x08000000  __FLASH_segment_used_start__  
+                                                            ----  Gb  [ Linker created ]
+  0x08000000  __FLASH_segment_start__                       ----  Gb  [ Linker created ]
+  0x08000000  __FLASH1_segment_used_start__  
+                                                            ----  Gb  [ Linker created ]
+  0x08000000  __FLASH1_segment_start__                      ----  Gb  [ Linker created ]
+  0x08000194  _vectors_end                             512  Code  Lc  stm32f401xc_Vectors.o
+  0x08000194  COL_MAP                         [488]      4  Code  Lc  start.o
+  0x0800021E  loop                                       4  Code  Lc  start.o
+  0x0800024C  chk_low                                    4  Code  Lc  start.o
+  0x08000258  read_btn                                   4  Code  Lc  start.o
+  0x08000294  do_win                                     4  Code  Lc  start.o
+  0x080002DC  restart                                    4  Code  Lc  start.o
+  0x080002EA  release                                    4  Code  Lc  start.o
+  0x08000344  wm_loop                                    4  Code  Lc  start.o
+  0x08000348  wm_poll                                    4  Code  Lc  start.o
+  0x0800035E  wm_end                                     4  Code  Lc  start.o
+  0x08000438  __FLASH_segment_used_end__  
+                                                            ----  Gb  [ Linker created ]
+  0x08000438  __FLASH1_segment_used_end__  
+                                                            ----  Gb  [ Linker created ]
+  0x08020000  __FLASH_segment_end__                         ----  Gb  [ Linker created ]
+  0x08020000  __FLASH1_segment_end__                        ----  Gb  [ Linker created ]
+  0x20000000  __RAM_segment_start__                         ----  Gb  [ Linker created ]
+  0x20000000  __RAM1_segment_start__                        ----  Gb  [ Linker created ]
+  0x2000F800  __RAM_segment_used_start__  
+                                                            ----  Gb  [ Linker created ]
+  0x2000F800  __RAM1_segment_used_start__  
+                                                            ----  Gb  [ Linker created ]
+  0x20010000  __stack_end__                                 ----  Gb  [ Linker created ]
+  0x20010000  __RAM_segment_used_end__                      ----  Gb  [ Linker created ]
+  0x20010000  __RAM_segment_end__                           ----  Gb  [ Linker created ]
+  0x20010000  __RAM1_segment_used_end__                     ----  Gb  [ Linker created ]
+  0x20010000  __RAM1_segment_end__                          ----  Gb  [ Linker created ]
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                      LINK SUMMARY                                       ***
+***                                                                                         ***
+***********************************************************************************************
+
+Memory breakdown:
+
+    1 080 bytes read-only  code    + 
+        0 bytes read-only  data    =   1 080 bytes read-only (total)
+    2 048 bytes read-write data
+
+Region summary:
+
+  Name        Range                     Size                 Used               Unused       Alignment Loss
+  ----------  -----------------  -----------  -------------------  -------------------  -------------------
+  FLASH       08000000-0801FFFF      131 072         1 080   0.82       129 992  99.18             0   0.00
+  RAM         20000000-2000FFFF       65 536         2 048   3.12        63 488  96.88             0   0.00
+
+Link complete: 0 errors.
