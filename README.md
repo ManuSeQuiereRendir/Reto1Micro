@@ -26,44 +26,6 @@ TARGET_LED = 3
 
 Si la posición actual coincide con el objetivo, se ejecuta la secuencia de victoria. Si no coincide, se ejecuta la secuencia de derrota.
 
-El flujo general es:
-
-```text
-                    ┌────────────────┐
-                    │  MAIN LOOP     │
-                    └───────┬────────┘
-                            ↓
-                    Actualizar tiempo
-                            ↓
-                    Mostrar LED actual
-                            ↓
-                 Controlar movimiento
-                     cada 100 ms
-                            ↓
-                    Revisar pulsador K1
-                            ↓
-                     ¿K1 presionado?
-                       /          \
-                     NO            SÍ
-                     │              ↓
-                     │         Esperar 30 ms
-                     │              ↓
-                     │       ¿Sigue presionado?
-                     │              ↓
-                     │       ¿R5 = TARGET_LED?
-                     │           /       \
-                     │         SÍ         NO
-                     │         ↓           ↓
-                     │        WIN         LOSE
-                     │         \           /
-                     │          \         /
-                     └─────────── REINICIO
-                                  ↓
-                              MAIN LOOP
-```
-
----
-
 ## 3. Temporización con SysTick
 
 El proyecto utiliza SysTick como referencia temporal.
